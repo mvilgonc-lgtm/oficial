@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-20260621030442P9PKYT"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-20260621030442P9PKYT">
+    <organization identifier="eXe-20260621030442P9PKYT" structure="hierarchical">
+      <title>OUR ENGLISH NEST - MARÍA ROSA VILLENA GONZÁLEZ</title>
+      <item identifier="ITEM-page-mqnticbr-44mksmr1d" identifierref="RES-page-mqnticbr-44mksmr1d" isvisible="true">
+        <title>INTRODUCCIÓN</title>
+      </item>
+      <item identifier="ITEM-page-mqnodifa-oossc7uui" identifierref="RES-page-mqnodifa-oossc7uui" isvisible="true">
+        <title>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO (2.1.)</title>
+      </item>
+      <item identifier="ITEM-page-mqnpebbp-o4sl452od" identifierref="RES-page-mqnpebbp-o4sl452od" isvisible="true">
+        <title>PROTEGE TUS DATOS PERSONALES Y DERECHOS DIGITALES(2.3.)</title>
+      </item>
+      <item identifier="ITEM-page-mqnq1ljh-h8thvy42t" identifierref="RES-page-mqnq1ljh-h8thvy42t" isvisible="true">
+        <title>PRODUCTO FINAL (4.1.)</title>
+      </item>
+      <item identifier="ITEM-page-mqnrcxka-mwdf2e0rn" identifierref="RES-page-mqnrcxka-mwdf2e0rn" isvisible="true">
+        <title>CURACIÓN DE CONTENIDOS (5.1.)</title>
+        <item identifier="ITEM-page-mqnrd68d-lxs6xgh9s" identifierref="RES-page-mqnrd68d-lxs6xgh9s" isvisible="true">
+          <title>PARA EL ALUMNADO</title>
+        </item>
+        <item identifier="ITEM-page-mqnrdaw0-m2x13iwpq" identifierref="RES-page-mqnrdaw0-m2x13iwpq" isvisible="true">
+          <title>PARA EL DOCENTE</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mqnryxr6-y5v7plio4" identifierref="RES-page-mqnryxr6-y5v7plio4" isvisible="true">
+        <title>LÍNEA TEMPORAL DEL PROYECTO (7.1.)</title>
+      </item>
+      <item identifier="ITEM-page-mqns6ebv-bgga7t0ef" identifierref="RES-page-mqns6ebv-bgga7t0ef" isvisible="true">
+        <title>CRITERIOS DE EVALUACIÓN ASOCIADOS A LAS ACTIVIDADES (6.1.)</title>
+      </item>
+      <item identifier="ITEM-page-mqnsir9y-bisap6czx" identifierref="RES-page-mqnsir9y-bisap6czx" isvisible="true">
+        <title>INSTRUMENTOS DE EVALUACIÓN (8.1.)</title>
+        <item identifier="ITEM-page-mqnsm78l-mpsgudrx0" identifierref="RES-page-mqnsm78l-mpsgudrx0" isvisible="true">
+          <title>ESCALA DE ESTIMACIÓN</title>
+        </item>
+        <item identifier="ITEM-page-mqnsmlny-8vujh6l6z" identifierref="RES-page-mqnsmlny-8vujh6l6z" isvisible="true">
+          <title>RÚBRICA</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mqno5yd9-ym6u13uq6" identifierref="RES-page-mqno5yd9-ym6u13uq6" isvisible="true">
+        <title>GUÍA DIDÁCTICA</title>
+      </item>
+      <item identifier="ITEM-page-mqnt21p3-yzcvhxwyb" identifierref="RES-page-mqnt21p3-yzcvhxwyb" isvisible="true">
+        <title>CRÉDITOS</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mqnticbr-44mksmr1d" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnodifa-oossc7uui" type="webcontent" adlcp:scormtype="sco" href="html/presentacion-y-descripcion-del-proyecto-21.html">
+      <file href="html/presentacion-y-descripcion-del-proyecto-21.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnpebbp-o4sl452od" type="webcontent" adlcp:scormtype="sco" href="html/protege-tus-datos-personales-y-derechos-digitales2.html">
+      <file href="html/protege-tus-datos-personales-y-derechos-digitales2.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnq1ljh-h8thvy42t" type="webcontent" adlcp:scormtype="sco" href="html/producto-final-41.html">
+      <file href="html/producto-final-41.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnrcxka-mwdf2e0rn" type="webcontent" adlcp:scormtype="sco" href="html/curacion-de-contenidos-51.html">
+      <file href="html/curacion-de-contenidos-51.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnrd68d-lxs6xgh9s" type="webcontent" adlcp:scormtype="sco" href="html/para-el-alumnado.html">
+      <file href="html/para-el-alumnado.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnrdaw0-m2x13iwpq" type="webcontent" adlcp:scormtype="sco" href="html/para-el-docente.html">
+      <file href="html/para-el-docente.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnryxr6-y5v7plio4" type="webcontent" adlcp:scormtype="sco" href="html/linea-temporal-del-proyecto-71.html">
+      <file href="html/linea-temporal-del-proyecto-71.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqns6ebv-bgga7t0ef" type="webcontent" adlcp:scormtype="sco" href="html/criterios-de-evaluacion-asociados-a-las-actividade.html">
+      <file href="html/criterios-de-evaluacion-asociados-a-las-actividade.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnsir9y-bisap6czx" type="webcontent" adlcp:scormtype="sco" href="html/instrumentos-de-evaluacion-81.html">
+      <file href="html/instrumentos-de-evaluacion-81.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnsm78l-mpsgudrx0" type="webcontent" adlcp:scormtype="sco" href="html/escala-de-estimacion.html">
+      <file href="html/escala-de-estimacion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnsmlny-8vujh6l6z" type="webcontent" adlcp:scormtype="sco" href="html/rubrica.html">
+      <file href="html/rubrica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqno5yd9-ym6u13uq6" type="webcontent" adlcp:scormtype="sco" href="html/guia-didactica.html">
+      <file href="html/guia-didactica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mqnt21p3-yzcvhxwyb" type="webcontent" adlcp:scormtype="sco" href="html/creditos.html">
+      <file href="html/creditos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/Colorful Illustrated Business Timeline Presentation.png"/>
+      <file href="content/resources/Ficha de trabajo para evaluar al profesor  ilustrativo colorido.png"/>
+      <file href="content/resources/Infografía Ciberseguridad Internet Online Consejos Ilustrado Tecnológico Verde Gris.jpg"/>
+      <file href="content/resources/OUR ENGLISH NEST!.pdf"/>
+      <file href="content/resources/OUR ENGLISH NEST-MARÍA ROSA VILLENA GONZÁLEZ.elpx"/>
+      <file href="content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul.png"/>
+      <file href="content/resources/descarga.png"/>
+      <file href="content/resources/katharina2013-cranes-1622538.jpg"/>
+      <file href="content/resources/mceclip0.png"/>
+      <file href="content/resources/mceclip1.png"/>
+      <file href="content/resources/mceclip3.png"/>
+      <file href="content/resources/mceclip4.png"/>
+      <file href="content/resources/mceclip6.png"/>
+      <file href="content/resources/mceclip7.png"/>
+      <file href="content/resources/mceclip8.png"/>
+      <file href="content/resources/qr_code.png"/>
+      <file href="idevices/external-website/exequextsq.svg"/>
+      <file href="idevices/external-website/external-website.css"/>
+      <file href="idevices/external-website/external-website.js"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_atools/exe_atools.css"/>
+      <file href="libs/exe_atools/exe_atools.js"/>
+      <file href="libs/exe_atools/exe_atools.png"/>
+      <file href="libs/exe_atools/exe_atools_ah.woff2"/>
+      <file href="libs/exe_atools/exe_atools_ah_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_cy.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_cy_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_ext.woff2"/>
+      <file href="libs/exe_atools/exe_atools_mo_vi.woff2"/>
+      <file href="libs/exe_atools/exe_atools_od.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_b.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_bi.woff"/>
+      <file href="libs/exe_atools/exe_atools_od_i.woff"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/fonts/Fredoka-Bold.woff"/>
+      <file href="theme/fonts/Fredoka-Regular.woff"/>
+      <file href="theme/fonts/Fredoka-SemiBold.woff"/>
+      <file href="theme/icons/activity.svg"/>
+      <file href="theme/icons/agreement.svg"/>
+      <file href="theme/icons/alert.svg"/>
+      <file href="theme/icons/arts.svg"/>
+      <file href="theme/icons/ask.svg"/>
+      <file href="theme/icons/book.svg"/>
+      <file href="theme/icons/calculate.svg"/>
+      <file href="theme/icons/case.svg"/>
+      <file href="theme/icons/chrono.svg"/>
+      <file href="theme/icons/collaborative.svg"/>
+      <file href="theme/icons/competencies.svg"/>
+      <file href="theme/icons/diary.svg"/>
+      <file href="theme/icons/diary_alt.svg"/>
+      <file href="theme/icons/discuss.svg"/>
+      <file href="theme/icons/download.svg"/>
+      <file href="theme/icons/draw.svg"/>
+      <file href="theme/icons/english.svg"/>
+      <file href="theme/icons/experiment.svg"/>
+      <file href="theme/icons/explore.svg"/>
+      <file href="theme/icons/file.svg"/>
+      <file href="theme/icons/gallery.svg"/>
+      <file href="theme/icons/geography.svg"/>
+      <file href="theme/icons/guide.svg"/>
+      <file href="theme/icons/history.svg"/>
+      <file href="theme/icons/info.svg"/>
+      <file href="theme/icons/interactive.svg"/>
+      <file href="theme/icons/letters.svg"/>
+      <file href="theme/icons/listen.svg"/>
+      <file href="theme/icons/math.svg"/>
+      <file href="theme/icons/music.svg"/>
+      <file href="theme/icons/nature.svg"/>
+      <file href="theme/icons/objectives.svg"/>
+      <file href="theme/icons/observe.svg"/>
+      <file href="theme/icons/passport.svg"/>
+      <file href="theme/icons/perform.svg"/>
+      <file href="theme/icons/piece.svg"/>
+      <file href="theme/icons/pieces.svg"/>
+      <file href="theme/icons/play.svg"/>
+      <file href="theme/icons/present.svg"/>
+      <file href="theme/icons/reflection.svg"/>
+      <file href="theme/icons/roadmap.svg"/>
+      <file href="theme/icons/share.svg"/>
+      <file href="theme/icons/sport.svg"/>
+      <file href="theme/icons/start.svg"/>
+      <file href="theme/icons/stop.svg"/>
+      <file href="theme/icons/suitcase.svg"/>
+      <file href="theme/icons/technology.svg"/>
+      <file href="theme/icons/think.svg"/>
+      <file href="theme/icons/think_alt.svg"/>
+      <file href="theme/icons/video.svg"/>
+      <file href="theme/img/arrow.svg"/>
+      <file href="theme/img/arrow_down.svg"/>
+      <file href="theme/img/arrow_down_menu.svg"/>
+      <file href="theme/img/arrow_down_white.svg"/>
+      <file href="theme/img/back_arrow.svg"/>
+      <file href="theme/img/background.png"/>
+      <file href="theme/img/book_color.svg"/>
+      <file href="theme/img/book_white.svg"/>
+      <file href="theme/img/forward_arrow.svg"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/img/logo.png"/>
+      <file href="theme/img/logo_responsive.png"/>
+      <file href="theme/img/menu_closed.svg"/>
+      <file href="theme/img/menu_open.svg"/>
+      <file href="theme/img/menu_open_color.svg"/>
+      <file href="theme/img/search.svg"/>
+      <file href="theme/img/switch.svg"/>
+      <file href="theme/img/switch_white.svg"/>
+      <file href="theme/img/teacher_hat.svg"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>
